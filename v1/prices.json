@@ -1,17 +1,59 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-25T11:23:27Z",
+  "generated_at": "2026-12-03T10:18:37Z",
   "generator": "bg-gas-scraper/1.0.0",
   "notice": "Derived from documents published by „Овергаз Мрежи“ АД and „Булгартрансгаз“ ЕАД.",
   "months": {
     "2026-12": {
-      "regions": {},
+      "regions": {
+        "mrezhi": {
+          "total_excl_vat": 90.22,
+          "unit": "EUR/MWh",
+          "components": {
+            "distribution": 18.71,
+            "supply": 3.01,
+            "transmission_access": 2.21,
+            "delivery": 66.29
+          },
+          "source_url": "https://www.overgas.bg/wp-content/uploads/2026/12/TSENA-SAJT_red.pdf",
+          "source_last_modified": "2026-12-02T08:43:14Z",
+          "observed_at": "2026-12-03T10:18:37Z"
+        },
+        "bansko_razlog": {
+          "total_excl_vat": 106.73,
+          "unit": "EUR/MWh",
+          "components": {
+            "distribution": 18.71,
+            "supply": 3.01,
+            "transmission_access": 2.21,
+            "delivery": 66.29,
+            "compression": 16.51
+          },
+          "source_url": "https://www.overgas.bg/wp-content/uploads/2026/12/TSENA-SAJT_red-KPG-Bansko-i-Razlog.pdf",
+          "source_last_modified": "2026-12-02T08:43:15Z",
+          "observed_at": "2026-12-03T10:18:37Z"
+        },
+        "karnobat": {
+          "total_excl_vat": 107.75,
+          "unit": "EUR/MWh",
+          "components": {
+            "distribution": 18.71,
+            "supply": 3.01,
+            "transmission_access": 2.21,
+            "delivery": 66.29,
+            "compression": 17.53
+          },
+          "source_url": "https://www.overgas.bg/wp-content/uploads/2026/12/TSENA-SAJT_red-KPG-Karnobat.pdf",
+          "source_last_modified": "2026-12-02T08:43:18Z",
+          "observed_at": "2026-12-03T10:18:37Z"
+        }
+      },
       "gcv": {
         "value": 10.78,
         "unit": "kWh/m3",
         "source_url": "https://bulgartransgaz.bg/files/useruploads/files/R_GCV_26_26December.xlsx",
         "source_last_modified": "2026-11-25T09:39:00Z",
-        "observed_at": "2026-11-25T11:23:27Z"
+        "observed_at": "2026-12-03T10:18:37Z"
       }
     },
     "2026-11": {
